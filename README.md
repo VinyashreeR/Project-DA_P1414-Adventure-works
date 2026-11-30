@@ -133,7 +133,6 @@ Maximum no of customers are in 0 – 2 miles Distance band
 
 ## Dashboard Previews
 
-### Tableau Dashboards
 <img width="535" height="266" alt="Screenshot 2026-10-22 043614" src="https://github.com/user-attachments/assets/1a36700a-9909-403a-a580-a8ed04a3e872" />
 
 <img width="254" height="188" alt="Screenshot 2026-10-22 052540" src="https://github.com/user-attachments/assets/df9fa3e1-31f2-4b45-9e42-3bea31ee1455" />
@@ -143,43 +142,10 @@ Maximum no of customers are in 0 – 2 miles Distance band
 <img width="454" height="236" alt="Screenshot 2026-10-22 103837" src="https://github.com/user-attachments/assets/aded16b6-d6d5-4969-b4a5-47ca37244962" />
 <img width="449" height="235" alt="Screenshot 2026-10-22 101223" src="https://github.com/user-attachments/assets/e4713422-7200-4eb8-9724-aa824973bbbc" />
 <img width="115" height="232" alt="Screenshot 2026-10-22 055233" src="https://github.com/user-attachments/assets/27e82cc6-9bbe-47d3-a3ca-2dc4d52dba2b" />
-
-### Power BI Dashboards
-
-Add your Power BI dashboard screenshots below.
-
-**Customer Analysis Dashboard**
-
-![Power BI Customer Dashboard](PowerBI/Screenshots/Customer_Dashboard.png)
-
-**Product Performance Dashboard**
-
-![Power BI Product Dashboard](PowerBI/Screenshots/Product_Dashboard.png)
-
-**Sales Analysis Dashboard**
-
-![Power BI Sales Dashboard](PowerBI/Screenshots/Sales_Dashboard.png)
-
----
-
-## Repository Structure
-
-```text
-Adventure-Works-Sales-Analysis/
-│
-├── README.md
-├── Data/
-├── SQL/
-├── Excel/
-├── Tableau/
-├── PowerBI/
-├── Reports/
-└── Documentation/
-```
-
-Each folder contains the relevant project files, analytical queries, dashboards, screenshots, and documentation.
-
----
+<img width="386" height="179" alt="Screenshot 2026-11-30 194424" src="https://github.com/user-attachments/assets/478cd74a-b6d0-4c7d-9a84-0b548943d9f7" />
+<img width="362" height="164" alt="Screenshot 2026-11-30 195351" src="https://github.com/user-attachments/assets/bc70baca-002b-48fe-9cf0-458ae8447eb7" />
+<img width="359" height="133" alt="Screenshot 2026-11-30 195416" src="https://github.com/user-attachments/assets/7b6cf8b1-cbba-476f-9e64-27913a94f397" />
+<img width="401" height="164" alt="Screenshot 2026-11-30 195444" src="https://github.com/user-attachments/assets/20853b24-7c71-464d-9868-563a7c52fe6d" />
 
 ## Business Impact
 
@@ -214,13 +180,7 @@ This project demonstrates how multiple data analytics and business intelligence 
 ## Author
 
 **Vinyashree R**
-
-Aspiring Data Analyst | Business Analyst
-
-Interested in transforming business data into meaningful insights and actionable recommendations.
+ Data Analyst | Business Analyst
 
 **Tools:** SQL | Microsoft Excel | Tableau | Power BI
 
----
-
-*This project was developed for learning, analytical practice, and portfolio demonstration purposes.*
